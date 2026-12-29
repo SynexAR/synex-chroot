@@ -1,0 +1,21 @@
+synex-chroot (1.0.0-1) unstable; urgency=medium
+
+  * Initial release.
+  * Added CLI-only rescue chroot helper for Synex live systems.
+  * Added support for ext4, xfs and btrfs root filesystems.
+  * Added automatic handling for the default Synex Btrfs layout.
+  * Added automatic detection of the @ Btrfs root subvolume.
+  * Added automatic mounting of @home, @log and @snapshots Btrfs subvolumes
+    when present.
+  * Added optional manual Btrfs root subvolume selection through
+    --btrfs-subvol.
+  * Added optional separate /boot and EFI partition mounting.
+  * Added list, mount, enter, umount and status modes.
+  * Added runtime bind mounts for /dev, /proc, /sys and /run.
+  * Added reliable /mnt mountpoint detection using mountpoint.
+  * Added automatic cleanup of partially mounted targets when mount
+    preparation fails.
+  * Documented common manual repair commands for GRUB, initramfs and APT
+    in the --help output.
+
+ -- Synex Team <root@synex.ar>  Fri, 01 May 2026 00:30:00 -0300

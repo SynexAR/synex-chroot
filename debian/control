@@ -1,0 +1,16 @@
+Source: synex-chroot
+Section: admin
+Priority: optional
+Maintainer: Synex Team <root@synex.ar>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+
+Package: synex-chroot
+Architecture: all
+Depends: ${misc:Depends}, bash, util-linux, mount, coreutils
+Description: Synex rescue chroot helper for live systems
+ synex-chroot prepares an installed Synex or Debian system under /mnt
+ from a live session. It mounts the target root filesystem, optional
+ separate /boot and EFI partitions, binds runtime filesystems, and enters
+ the target system using chroot.
